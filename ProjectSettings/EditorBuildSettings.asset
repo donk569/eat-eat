@@ -6,6 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/EatEat/Scenes/Bootstrap.unity
+    guid: 93364330505494543b5fb5a08b1c75c8
+  - enabled: 1
+    path: Assets/EatEat/Scenes/Diagnostics.unity
+    guid: b3d359218ab79b54ebea7e414475cba4
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects: {}

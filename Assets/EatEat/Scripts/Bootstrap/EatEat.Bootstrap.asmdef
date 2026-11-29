@@ -1,0 +1,11 @@
+{
+  "name": "EatEat.Bootstrap",
+  "rootNamespace": "EatEat.Bootstrap",
+  "autoReferenced": false,
+  "references": [
+    "EatEat.Application",
+    "EatEat.Infrastructure",
+    "EatEat.Presentation",
+    "Unity.Netcode.Runtime"
+  ]
+}

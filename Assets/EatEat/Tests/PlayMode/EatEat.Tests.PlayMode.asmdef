@@ -1,0 +1,14 @@
+{
+  "name": "EatEat.Tests.PlayMode",
+  "rootNamespace": "EatEat.Tests.PlayMode",
+  "references": [
+    "EatEat.Infrastructure",
+    "Unity.Netcode.Runtime",
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ],
+  "autoReferenced": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

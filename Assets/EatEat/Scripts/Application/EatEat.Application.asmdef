@@ -1,0 +1,6 @@
+{
+  "name": "EatEat.Application",
+  "rootNamespace": "EatEat.Application",
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

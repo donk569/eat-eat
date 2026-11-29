@@ -1,0 +1,6 @@
+{
+  "name": "EatEat.Domain",
+  "rootNamespace": "EatEat.Domain",
+  "autoReferenced": false,
+  "noEngineReferences": true
+}

@@ -1,0 +1,16 @@
+{
+  "name": "EatEat.Tests.EditMode",
+  "rootNamespace": "EatEat.Tests.EditMode",
+  "references": [
+    "EatEat.Domain",
+    "EatEat.Application",
+    "EatEat.Infrastructure"
+  ],
+  "autoReferenced": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

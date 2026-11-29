@@ -1,0 +1,10 @@
+{
+  "name": "EatEat.Infrastructure",
+  "rootNamespace": "EatEat.Infrastructure",
+  "autoReferenced": false,
+  "references": [
+    "EatEat.Domain",
+    "EatEat.Application",
+    "Unity.Netcode.Runtime"
+  ]
+}

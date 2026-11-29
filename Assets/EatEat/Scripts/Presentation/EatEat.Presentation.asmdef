@@ -1,0 +1,9 @@
+{
+  "name": "EatEat.Presentation",
+  "rootNamespace": "EatEat.Presentation",
+  "autoReferenced": false,
+  "references": [
+    "EatEat.Application",
+    "UnityEngine.UI"
+  ]
+}
